@@ -1,0 +1,17 @@
+transformers>=4.35.0
+accelerate>=0.24.0
+bitsandbytes>=0.41.0
+torch>=2.0.0
+pandas>=2.0.0
+tqdm>=4.65.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+numpy>=1.24.0
+pyarrow>=12.0.0
+python-dateutil>=2.8.0
+
+# For downloading from Google Drive on cloud servers
+gdown>=4.7.0
+
+# Optional: For flash attention support (requires compatible GPU)
+flash-attn>=2.0.0

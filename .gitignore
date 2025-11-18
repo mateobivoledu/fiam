@@ -1,0 +1,12 @@
+# Ignore ret_sample files
+ret_sample*
+
+# Ignore pickle files
+*.pkl
+*.pickle
+
+# Ignore link table
+cik_gvkey_linktable_USA_only.csv
+acc_ratios.csv
+mkt_ind.csv
+factor_char_list.csv
